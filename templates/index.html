@@ -1,0 +1,16 @@
+{%load static %}
+<link rel"stylesheet" href={"% static 'style.css'%"}>
+
+<body style=background-color:brown;>
+<h1 style=background-color:red;>I'm learning Django</h1>
+<h2> you are welcome, your firstname is {{firstname}} <br> 
+and your lastname is {{lastname}} <br> the school are {{school_list}}</p>
+<form method='POST' action='counter'>
+    {% csrf_token %}
+    <p>Enter your text to count</p>
+<textarea name="text" rows="10" cols="50"></textarea><br>
+<input type="submit" placeholder="submit">
+</form>
+
+<p>the amount of words count is {{amount_word}}</p>
+</body>
